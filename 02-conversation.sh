@@ -1,7 +1,6 @@
 #!/bin/bash
 
-echo "Ramesh:: Hi suresh, How are you?"
-echo "Suresh:: Hi Ramesh, I am fine what about you?"
-echo "Ramesh:: I am good Suresh. where did you live ?"
-echo "Suresh:: I live in chennai Ramesh"
-
+echo "Ramesh: Hi suresh How are you?"
+echo "suresh: Hi Ramesh I'm fine. what about you?"
+echo "Ramesh: Doing good, where are you now?"
+echo "suresh: Hyderabad"
